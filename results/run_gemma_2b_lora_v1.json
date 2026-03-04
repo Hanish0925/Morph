@@ -1,0 +1,60 @@
+{
+  "run": "gemma_2b_lora_v1",
+  "timestamp": "2026-03-01T10:20:05.716827",
+  "model": "../outputs/gemma_te_morph/final_model",
+  "config": {
+    "base_model": "google/gemma-2-2b",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "epochs": 1,
+    "lr": 0.0002,
+    "num_beams": 4,
+    "max_new_tokens": 128
+  },
+  "metrics": {
+    "bleu": 4.75,
+    "chrf": 27.76
+  },
+  "translations": [
+    {
+      "src": "The sun rises in the east.",
+      "pred": "ఉదయం తూర్పు దిశలో ఉదయించింది."
+    },
+    {
+      "src": "She went to the market yesterday.",
+      "pred": "గత రోజు ఆమె మార్కెట్‌కు వెళ్లింది."
+    },
+    {
+      "src": "Is that the reason?",
+      "pred": "అది కారణమేనా?"
+    },
+    {
+      "src": "The government announced a new policy for farmers.",
+      "pred": "రైతులకు కొత్త పరిస్థితిని ప్రభుత్వం ప్రకటించింది."
+    },
+    {
+      "src": "He resigned from the party and joined the opposition.",
+      "pred": "ఆయన పార్టీ నుంచి రాజీనామా చేసి ప్రతిపక్ష పార్టీలో చేరారు."
+    },
+    {
+      "src": "Lending rates have fallen sharply this quarter.",
+      "pred": "ఈ క్వార్టర్‌లో లెండింగ్‌ రేట్లు తీవ్రంగా పడిపోయాయి."
+    },
+    {
+      "src": "The students who studied hard passed the examination.",
+      "pred": "చాలా కష్టపడి నేర్చుకున్న విద్యార్థులు పరీక్షలో విజయం సాధ"
+    },
+    {
+      "src": "The committee will meet on Tuesday to discuss the budget proposals.",
+      "pred": "బడ్జెట్ ప్రతిపాదనలపై కమిటీ సమావేశం ఆదివారం ఉదయం"
+    },
+    {
+      "src": "Hyderabad is the capital of Telangana.",
+      "pred": "తెలంగాణ రాష్ట్ర రాజధాని హైదరాబాద్."
+    },
+    {
+      "src": "The Chief Minister inaugurated the new hospital.",
+      "pred": "కొత్త ఆసుపత్రిని ప్రారంభించిన ముఖ్యమంత్రి."
+    }
+  ]
+}

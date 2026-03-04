@@ -1,0 +1,54 @@
+{
+  "run": "nllb_v1",
+  "timestamp": "2026-02-28T14:08:03.831708",
+  "model": "../outputs/nllb_te_morph/final_model",
+  "config": {
+    "base_model": "facebook/nllb-200-distilled-600M",
+    "encoder_frozen": true,
+    "epochs": 3,
+    "lr": 3e-05,
+    "num_beams": 4
+  },
+  "translations": [
+    {
+      "src": "The sun rises in the east.",
+      "pred": "సూర్యుడు తూర్పు వైపున లేచి ఉంటాడు."
+    },
+    {
+      "src": "She went to the market yesterday.",
+      "pred": "నిన్న ఆమె మార్కెట్ కి వెళ్లింది."
+    },
+    {
+      "src": "Is that the reason?",
+      "pred": "దానికి కారణం ఇదేనా?"
+    },
+    {
+      "src": "The government announced a new policy for farmers.",
+      "pred": "రైతుల కోసం కొత్త విధానాన్ని ప్రభుత్వం ప్రకటించింది."
+    },
+    {
+      "src": "He resigned from the party and joined the opposition.",
+      "pred": "పార్టీ నుంచి రాజీనామా చేసి ప్రతిపక్షంలో చేరారు."
+    },
+    {
+      "src": "Lending rates have fallen sharply this quarter.",
+      "pred": "ఈ త్రైమాసికంలో రుణాల రేట్లు భారీగా తగ్గాయి."
+    },
+    {
+      "src": "The students who studied hard passed the examination.",
+      "pred": "కష్టపడి చదువుకున్న విద్యార్థులు పరీక్షల్లో ఉత్తీర్ణత సాధించారు."
+    },
+    {
+      "src": "The committee will meet on Tuesday to discuss the budget proposals.",
+      "pred": "ఈ బడ్జెట్ ప్రతిపాదనలపై చర్చించేందుకు మంగళవారం కమిటీ సమావేశం కానుంది."
+    },
+    {
+      "src": "Hyderabad is the capital of Telangana.",
+      "pred": "హైదరాబాద్ తెలంగాణ రాజధాని."
+    },
+    {
+      "src": "The Chief Minister inaugurated the new hospital.",
+      "pred": "ఈ కొత్త ఆసుపత్రిని ముఖ్యమంత్రి ప్రారంభించారు."
+    }
+  ]
+}

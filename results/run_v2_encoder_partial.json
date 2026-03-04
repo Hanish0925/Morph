@@ -1,0 +1,55 @@
+{
+  "run": "v2",
+  "timestamp": "2026-02-21T19:17:07.167686",
+  "model": "../outputs/mbart_te_morph_v2/final_model_v2",
+  "config": {
+    "encoder_frozen": "bottom 6 layers only",
+    "encoder_unfrozen": "top 6 layers",
+    "epochs": 2,
+    "lr": 5e-06,
+    "num_beams": 4,
+    "loaded_from": "v1 final_model"
+  },
+  "translations": [
+    {
+      "src": "The sun rises in the east.",
+      "pred": "సూర్యుడు ఈస్ట్ లో పెరుగుతుంది."
+    },
+    {
+      "src": "She went to the market yesterday.",
+      "pred": "ఆమె నిన్న మార్కెట్ లో వెళ్ళింది."
+    },
+    {
+      "src": "Is that the reason?",
+      "pred": "ఆ కారణం?"
+    },
+    {
+      "src": "The government announced a new policy for farmers.",
+      "pred": "ప్రభుత్వం రైతులు కోసం కొత్త విధానంనిကြော်ငြာించారు."
+    },
+    {
+      "src": "He resigned from the party and joined the opposition.",
+      "pred": "ఆయన పార్టీ నుంచి విరాక్షించారు మరియు ఆస్పెన్షన్ లో చేరాడు."
+    },
+    {
+      "src": "Lending rates have fallen sharply this quarter.",
+      "pred": "ఈ క్వార్టర్ లో రుణాల రేటులు భారీగా పడిపోయింది."
+    },
+    {
+      "src": "The students who studied hard passed the examination.",
+      "pred": "కఠినంగా అధ్యయనిన విద్యార్థులు పరీక్షను ఆమోదించింది."
+    },
+    {
+      "src": "The committee will meet on Tuesday to discuss the budget proposals.",
+      "pred": "కమిషన్ ఆరోపణ ప్రస్తావనాలను చర్చ చేయడానికిင်္ဂါ கிழமை కమిషన్ కలుస్తాం."
+    },
+    {
+      "src": "Hyderabad is the capital of Telangana.",
+      "pred": "హైదరాబాదు Telangana ప్రధాన నగరం."
+    },
+    {
+      "src": "The Chief Minister inaugurated the new hospital.",
+      "pred": "కొత్త ఆస్పత్రికి ప్రధాన మంత్రి ప్రారంభించారు."
+    }
+  ]
+}
